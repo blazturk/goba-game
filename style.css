@@ -316,3 +316,11 @@ h2 {
     cursor: pointer;
 }
 
+
+@media (max-height: 640px) and (max-width: 600px) {
+    .header > img { width: 40px; }
+    h2 { font-size: 32px; }
+    #keyboard button { height: 42px; }
+}
+
+
