@@ -55,7 +55,7 @@ function checkCurrentWord() {
     newGameBtn.textContent = "Igraj ponovno!"
     newGameBtn.setAttribute("id", "playAgainBtn")
     alertParagraph.textContent = "Zmagal si!"
-    alertParagraph.appendChild(newGameBtn)
+    document.getElementById("keyboard").before(newGameBtn)
     newGameBtn.addEventListener("click", function() {
       window.location.reload();
     })

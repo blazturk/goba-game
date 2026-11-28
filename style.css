@@ -143,14 +143,18 @@ body {
 }
 
 #alert {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100vw - 32px);
+    margin: 12px 0 0;
     text-align: center;
     color: white;
     font-family: "Poppins", sans-serif;
     font-weight: 700;
-    font-style: normal;
-    font-size: 20px;
-    margin-top: 100px;
-    position: absolute;
+    font-size: 16px;
 }
 
 #alert:empty {
@@ -199,13 +203,17 @@ h2 {
         background: #fa9016;
 }
 
+#grid-wrap {
+    position: relative;
+    margin-top: -50px;
+    margin-bottom: 40px;
+}
+
 #word-grid {
     height: 210px;
     overflow-y: scroll;
     overflow-x: hidden;
     scroll-snap-type: y mandatory;
-    margin-top: -50px;
-    margin-bottom: 40px;
 }
 
 @supports not selector(::-webkit-scrollbar) {
@@ -316,11 +324,6 @@ h2 {
     cursor: pointer;
 }
 
-
-@media (max-height: 640px) and (max-width: 600px) {
-    .header > img { width: 40px; }
-    h2 { font-size: 32px; }
-    #keyboard button { height: 42px; }
+@media (min-width: 576px) {
+    #alert { font-size: 20px; }
 }
-
-
