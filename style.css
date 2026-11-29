@@ -324,6 +324,8 @@ h2 {
     cursor: pointer;
 }
 
-@media (min-width: 576px) {
+@media (max-width: 576px) {
     #alert { font-size: 20px; }
+    .header > img { margin-top: -10vh; }
+    .header > h2 { margin-top: -10vh; }
 }
